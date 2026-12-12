@@ -1,0 +1,362 @@
+{
+ "card_version": 2,
+ "code_commit": null,
+ "decision_sha256": "8da6528993b2e309315d21158b1d432eceaa34e1a32dbd54a0bd0617370d0d0f",
+ "diagnostics": {
+  "active_runners": 18,
+  "entropy": {
+   "bin": "中間",
+   "n_bin": "16〜18"
+  },
+  "market_complete": true,
+  "place": {
+   "horse_no": 2,
+   "probability": 0.6547461597199065,
+   "selection": "ai-value-top1-v1"
+  },
+  "prospective_eligible": true,
+  "reasons": [],
+  "states": [
+   "正常参考"
+  ],
+  "status": "正常参考",
+  "strategies": {
+   "ai-value-top1-v1": [
+    2
+   ],
+   "longshot-fq005-v1": [
+    12
+   ],
+   "track-win-ev105-v1": [
+    1,
+    9,
+    11
+   ],
+   "track-win-ev120-v1": [
+    9,
+    11
+   ]
+  },
+  "top": {
+   "AI": [
+    2,
+    1,
+    3
+   ],
+   "基礎": [
+    2,
+    3,
+    14
+   ]
+  },
+  "wide": {
+   "break_even": 3.128611790243297,
+   "pair": [
+    1,
+    2
+   ],
+   "probability": 0.3196305796451131
+  }
+ },
+ "generated_at": "2026-12-12 11:14:00.682118",
+ "horses": [
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": true,
+   "bet_top_win": true,
+   "bet_value_place": true,
+   "bet_value_win": true,
+   "fundamental_place": 0.4255119622286453,
+   "fundamental_win": 0.1924240298047353,
+   "horse_no": 2,
+   "p_place": 0.6547461597199065,
+   "p_win": 0.35982202913617456,
+   "rank": 1
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": true,
+   "bet_value_win": true,
+   "fundamental_place": 0.11120043360638843,
+   "fundamental_win": 0.027292087798635886,
+   "horse_no": 1,
+   "p_place": 0.41447235756003764,
+   "p_win": 0.1390201253315434,
+   "rank": 2
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.39378004524265847,
+   "fundamental_win": 0.16659043362870474,
+   "horse_no": 3,
+   "p_place": 0.36623767924721146,
+   "p_win": 0.11430081741856808,
+   "rank": 3
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.32794953596864074,
+   "fundamental_win": 0.1216816660006711,
+   "horse_no": 14,
+   "p_place": 0.2571447377881228,
+   "p_win": 0.06970664018257042,
+   "rank": 4
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.2946985094379479,
+   "fundamental_win": 0.10261237833476843,
+   "horse_no": 5,
+   "p_place": 0.24898453736400195,
+   "p_win": 0.06686214638197562,
+   "rank": 5
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.14413109693526835,
+   "fundamental_win": 0.03782384755776164,
+   "horse_no": 6,
+   "p_place": 0.18716833534915642,
+   "p_win": 0.047035694733250956,
+   "rank": 6
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.215615226863189,
+   "fundamental_win": 0.06478534036644958,
+   "horse_no": 13,
+   "p_place": 0.1661797979936487,
+   "p_win": 0.04091631697020726,
+   "rank": 7
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.09914884480480539,
+   "fundamental_win": 0.023708189990452346,
+   "horse_no": 7,
+   "p_place": 0.10014084388345862,
+   "p_win": 0.023317548234116057,
+   "rank": 8
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.09738374575944792,
+   "fundamental_win": 0.0231951384012662,
+   "horse_no": 16,
+   "p_place": 0.09785743512740605,
+   "p_win": 0.022748558231608082,
+   "rank": 9
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.15509644222299582,
+   "fundamental_win": 0.04158047944436696,
+   "horse_no": 8,
+   "p_place": 0.09360304590391703,
+   "p_win": 0.021694705028549546,
+   "rank": 10
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.12922857227944323,
+   "fundamental_win": 0.032921162380386074,
+   "horse_no": 18,
+   "p_place": 0.09015414787529175,
+   "p_win": 0.020846269006035933,
+   "rank": 11
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.030142781160262738,
+   "fundamental_win": 0.005912553075964485,
+   "horse_no": 15,
+   "p_place": 0.09009016158319767,
+   "p_win": 0.020830577380336626,
+   "rank": 12
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.10037180230386432,
+   "fundamental_win": 0.024065428500937243,
+   "horse_no": 4,
+   "p_place": 0.06440969431348487,
+   "p_win": 0.014669323149250567,
+   "rank": 13
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.26680187618803475,
+   "fundamental_win": 0.08815858863442376,
+   "horse_no": 12,
+   "p_place": 0.056119359985990956,
+   "p_win": 0.012734096436045155,
+   "rank": 14
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.11742225445988884,
+   "fundamental_win": 0.029198112255948785,
+   "horse_no": 17,
+   "p_place": 0.039856984718036864,
+   "p_win": 0.009003279976946528,
+   "rank": 15
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.03924395352327365,
+   "fundamental_win": 0.007982187007146797,
+   "horse_no": 10,
+   "p_place": 0.03357937851697819,
+   "p_win": 0.00758302138319896,
+   "rank": 16
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.02774583570729559,
+   "fundamental_win": 0.005383639856997862,
+   "horse_no": 9,
+   "p_place": 0.01962767153636759,
+   "p_win": 0.004454425509811109,
+   "rank": 17
+  },
+  {
+   "bet_confidence_place": false,
+   "bet_confidence_win": false,
+   "bet_margin_place": false,
+   "bet_margin_win": false,
+   "bet_top_place": false,
+   "bet_top_win": false,
+   "bet_value_place": false,
+   "bet_value_win": false,
+   "fundamental_place": 0.024527081311317568,
+   "fundamental_win": 0.004684736960382621,
+   "horse_no": 11,
+   "p_place": 0.01962767153636759,
+   "p_win": 0.004454425509811109,
+   "rank": 18
+  }
+ ],
+ "model_sha256": "bd4ac0ab8c56b8191ba3b9357dfd9c4b5cebe8a4f89052cd88bfd2c7c1d8d93e",
+ "race": "中山4R",
+ "race_id": "2026|1212|06|05|03|04",
+ "rules": {
+  "ai-value-top1-v1": "全活動馬の市場入力が揃い、p_win−q>0.03からp_win最大1頭。同率は馬番昇順",
+  "longshot-fq005-v1": "q<0.05からfundamental_win/q最大1頭。同率は馬番昇順",
+  "track-win-ev105-v1": "p_win×表示単勝倍率>=1.05の全頭（紙上記録）",
+  "track-win-ev120-v1": "p_win×表示単勝倍率>=1.20の全頭（紙上記録）"
+ },
+ "start_at": "2026-12-12 11:25:00"
+}
